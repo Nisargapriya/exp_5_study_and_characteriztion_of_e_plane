@@ -54,11 +54,8 @@ The two main-guide arms are symmetrical with respect to the auxiliary arm. If po
 ---
 
 ## Observation
+<img width="1280" height="996" alt="WhatsApp Image 2026-12-19 at 9 49 47 AM (8)" src="https://github.com/user-attachments/assets/af8babc2-720e-486c-9568-1422925a57fd" />
 
-*(Include your own table relevant to the experiment.)*
-
-
----
 
 ## Precautions
 
@@ -69,5 +66,4 @@ The two main-guide arms are symmetrical with respect to the auxiliary arm. If po
 * Do not look directly into an open waveguide.
 
 ## Result
-
-The characteristics of the E-plane tee were studied.
+<img width="1280" height="436" alt="WhatsApp Image 2026-12-19 at 9 49 47 AM (9)" src="https://github.com/user-attachments/assets/6ffbe64d-1545-4edc-abe6-84c3047422ac" />
